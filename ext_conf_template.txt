@@ -1,0 +1,20 @@
+# cat=basic/connection; type=string; label=imgproxy URL:URL of the imgproxy service (e.g. http://imgproxy:8080). Can be overridden by IMGPROXY_URL env var.
+imgproxyUrl = http://imgproxy:8080
+
+# cat=basic/connection; type=string; label=HMAC Key:Hex-encoded key for imgproxy URL signing. Can be overridden by IMGPROXY_KEY env var. Leave empty to disable signing.
+imgproxyKey =
+
+# cat=basic/connection; type=string; label=HMAC Salt:Hex-encoded salt for imgproxy URL signing. Can be overridden by IMGPROXY_SALT env var. Leave empty to disable signing.
+imgproxySalt =
+
+# cat=basic/connection; type=int+; label=HTTP Timeout:Timeout in seconds for HTTP requests to imgproxy.
+timeout = 10
+
+# cat=basic/behavior; type=boolean; label=Fallback to Local Processor:Fall back to LocalImageProcessor (GraphicsMagick/ImageMagick) when imgproxy is unavailable.
+fallbackToLocal = 1
+
+# cat=basic/source; type=string; label=Source URL Prefix:Prefix for source file URLs sent to imgproxy. Use 'local:///' for shared volumes, 'http://your-host/' for HTTP access, 's3://bucket/' for S3. Can be overridden by IMGPROXY_SOURCE_PREFIX env var.
+sourceUrlPrefix = local:///
+
+# cat=basic/source; type=string; label=Source Base Path:Base filesystem path that gets replaced by the source URL prefix. Defaults to TYPO3 public path.
+sourceBasePath =

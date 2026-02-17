@@ -1,0 +1,34 @@
+{
+    "name": "dkd/imgproxy",
+    "type": "typo3-cms-extension",
+    "description": "Delegates TYPO3 image processing to an external imgproxy service. Enables slim Docker images without GraphicsMagick for Kubernetes HA setups.",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "dkd Internet Service GmbH",
+            "email": "info@dkd.de"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dkd\\Imgproxy\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Dkd\\Imgproxy\\Tests\\": "Tests/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "imgproxy"
+        }
+    }
+}

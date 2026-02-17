@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-02-17T00:00:00Z">
+        <header/>
+        <body>
+            <trans-unit id="extension.title">
+                <source>imgproxy Image Processing</source>
+            </trans-unit>
+            <trans-unit id="extension.description">
+                <source>Delegates TYPO3 image processing to an external imgproxy service.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
